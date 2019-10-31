@@ -1,0 +1,94 @@
+#footer{
+    width: 100%;
+    background: #efefef;
+    border: none;
+    left: 0;
+    margin: 0;
+    padding: 5px 0;
+}
+#footer .title {
+    text-align: center;
+}
+#footer .row {
+    margin: 0;
+}
+#footer a {
+    color: inherit !important;
+}
+#footer .rights p{
+    font-size: 11px !important;
+}
+#footer ul{
+    list-style: none;
+    margin-bottom: 5px;
+}
+#footer ul li{
+    display: inline-block;
+}
+#footer ul li select{
+    padding: 5px;
+    width: 150px;
+    margin-right: 20px;
+}
+#footer ul li button{
+    padding: 5px 5px;
+    margin-top: -3px;
+}
+#footer ul li button span{
+    font-size: 20px;
+}
+#footer .help {
+    margin: 9px 0 4px 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+}
+#footer .help-frame {
+    height: calc(100vh - 180px);
+    overflow: auto;
+}
+
+#footer h4 {
+    text-shadow: none;
+}
+
+#footer .modal-header h4 {
+    color: #2a94d6 !important;
+    font-size: 116%;
+    font-weight: bold;
+}
+
+#footer .modal-dialog {
+    width: 85vw;
+}
+
+#footer .help-frame {
+    width: 100%;
+    height: calc(100vh - 200px);
+    padding-right: 15px;
+}
+#footer .help-frame h1{
+    color: #353744 !important;
+}
+
+#footer #change-info-container #change-info-found{
+    display: inline-block;
+    color: red;
+    padding-right: 20px;
+    margin: 4px 0;
+    vertical-align: top;
+    font-size: 20px !important;
+}
+
+
+/* On screens that are 600px or less, set the background color to olive */
+@media screen and (min-width: 1100px) and  ( max-width: 1290px) {
+    #footer .rights p{
+        font-size: 10px;
+    }
+}
+@media screen and (max-width: 1100px) {
+    #footer .rights p{
+        font-size: 9px;
+    }
+}

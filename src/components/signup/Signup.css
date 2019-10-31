@@ -1,0 +1,49 @@
+#signup {
+    height: 100%;
+    min-height: 100vh;
+}
+#signup .form-signup {
+    max-width: 50vw;
+    padding: 15px 35px 85px;
+    margin: 80px auto;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+#signup h4 { color:#0aa729; font-size:116%; font-weight:bold;}
+#signup .form-signup-heading {
+    margin-bottom: 30px;
+}
+
+#signup .form-control {
+    position: relative;
+    font-size: 16px;
+    height: auto;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+#signup .required {
+    display:inline;
+    float:none;
+    color:red !important;
+    font-weight:bold;
+    margin:0;
+    padding:0;
+}
+
+#signup .signup-btn {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    letter-spacing: 1px;
+    display: inline-block;
+    padding: 8px 32px;
+    border: none;
+    border-radius: 5px;
+    -webkit-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition: 0.5s;
+    margin: 10px 0;
+    color: #fff;
+    background: #2a94d6;
+}

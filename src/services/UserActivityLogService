@@ -1,0 +1,11 @@
+import axiosInstance from '../utils/AuthInterceptor'
+
+const Api = {
+
+    userActivityLogList: function() {
+        return axiosInstance.get('/logs/getActivityLoglist');
+    }
+
+};
+
+export default Api;

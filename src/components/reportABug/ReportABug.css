@@ -1,0 +1,53 @@
+#report-bug {
+    height: 100%;
+    background-color: #2a94d6;
+}
+#report-bug .report-bug-container {
+    max-width: 75vw;
+    padding: 15px 45px 10px;
+    margin: 40px auto;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+#report-bug .report-bug-heading {
+    margin-bottom: 30px;
+}
+
+#report-bug .report-bug-btn {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    letter-spacing: 1px;
+    display: inline-block;
+    padding: 8px 32px;
+    border: none;
+    border-radius: 5px;
+    -webkit-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition: 0.5s;
+    margin: 10px 15px 10px 0;
+    color: #fff;
+    background: #2a94d6;
+}
+
+#report-bug .back-btn {
+    background: #fff;
+    color: #2a94d6;
+    border: 1px solid #2a94d6;
+}
+
+#report-bug .ql-toolbar {
+    display: block;
+    background: #eaecec;
+    border-top-left-radius: 0.5em;
+    border-top-right-radius: 0.5em;
+}
+
+#report-bug .ql-editor {
+    min-height: 18em;
+}
+
+#report-bug .ql-image {
+    height: 36px;
+    width: 40px;
+}

@@ -1,0 +1,10 @@
+import React from 'react';
+import ReactDOM from 'react-dom';
+import './index.css';
+import App from './App';
+import registerServiceWorker from './registerServiceWorker';
+import ErrorBoundary from './components/errorHandler/ErrorBoundary'
+
+
+ReactDOM.render(<ErrorBoundary><App /></ErrorBoundary> , document.getElementById('root'));
+registerServiceWorker();

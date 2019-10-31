@@ -1,0 +1,49 @@
+#signin {
+    height: 100%;
+    min-height: 100vh;
+}
+#signin .form-signin {
+    max-width: 380px;
+    padding: 15px 35px 15px;
+    margin: 80px auto 0 auto;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+#signin .checkbox {
+    font-weight: normal;
+}
+
+#signin .form-control {
+    position: relative;
+    font-size: 16px;
+    height: auto;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+#signin .signin-btn {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    letter-spacing: 1px;
+    display: inline-block;
+    padding: 8px 32px;
+    border: none;
+    border-radius: 5px;
+    -webkit-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition: 0.5s;
+    margin: 10px 0;
+    color: #fff;
+    background: #2a94d6;
+}
+
+#signin .signin-btn i {
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+#signin a {
+    color: #006fa6;
+}

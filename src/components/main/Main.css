@@ -1,0 +1,167 @@
+#dashboard .help-modal {
+    background-color: transparent;
+}
+
+#tcontainer footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #efefef;
+    border: none;
+    left: 0;
+    margin: 0;
+    padding: 5px 0;
+    z-index: 1000;
+}
+.search-field button{
+    padding: 7px 7px !important;
+    margin-top: 0!important;
+}
+textarea {
+    resize: vertical;
+}
+.overlay {
+    display: none;
+    position: absolute;
+    top: 0;
+    height: 100vh;
+    width: 0;
+    z-index: 9999;
+    background-color: rgba(0,0,0, 0.8); /* Black w/opacity */
+    transition: visibility 0s, opacity 0.5s linear; /* 0.5 second transition effect to slide in or slide down the overlay (height or width, depending on reveal) */
+}
+.loader-container {
+    top: 40vh;
+    left: 45vw;
+    z-index: 9999;
+    position: absolute;
+    font-weight: bold;
+    text-align: center;
+}
+.loader {
+    border: 10px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 10px solid rgb(42, 148, 214);
+    width: 100px;
+    height: 100px;
+    -webkit-animation: spin 2s linear infinite;
+    animation: spin 2s linear infinite;
+}
+/* Safari */
+@-webkit-keyframes spin {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.snackbar {
+    display: none;
+    min-width: 250px;
+    margin-left: -125px;
+    background-color: #4CAF50;
+    color: #fff;
+    text-align: center;
+    border-radius: 3px;
+    padding: 16px;
+    position: absolute;
+    z-index: 9999;
+    left: 50%;
+    top: 60px;
+    font-weight: bold;
+}
+
+/* Show the snackbar when clicking on a button (class added with JavaScript) */
+#save-tree.show, #delete-tree.show, #reject-tree.show, #approve-tree.show {
+    visibility: visible; /* Show the snackbar */
+
+    /* Add animation: Take 0.5 seconds to fade in and out the snackbar.
+    However, delay the fade out process for 2.5 seconds */
+    -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+.margin-bottom{
+    margin-bottom:20px;
+}
+
+.width-custom{
+    width: 96%;
+}
+.color-blue{
+    color:#21618C;
+}
+.padding-left{
+    padding-left: 22px;
+}
+
+.help-block{
+    display: inline-block;
+    float: right;
+}
+.glyphicon-remove{
+    display: none;
+}
+.glyphicon-ok{
+    display: none;
+}
+/* Animations to fade the snackbar in and out */
+@-webkit-keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+
+@keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+
+@-webkit-keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+
+@keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+
+#dashboard .navbar-inverse {
+    background-color: #2a94d6;
+    border-color: #2a94d6;
+    border-radius: 0;
+}
+#dashboard .btn.btn-app {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 5px 11px;
+    border: none;
+    color: #fff;
+}
+#dashboard .btn.edit-info {
+    background: #2a94d6;
+}
+
+#dashboard .btn.cancel {
+    background: #908f8f;
+}
+
+#dashboard .navbar-inverse .navbar-nav>li>a {
+    color: #fff;
+}
+
+#search-count{
+    position: absolute;
+    bottom: 5px;
+    right: 95px;
+}
+#search-count button{
+    background: none;
+    border: none;
+    font-size: 20px;
+    padding: 0 3px !important;
+}

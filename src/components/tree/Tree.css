@@ -1,0 +1,324 @@
+
+/***************************************************
+// Tree Css
+/***************************************************
+
+/** DISABLE TEXT SELECTION (SET ON BODY WHEN DRAGGING IS OCCURRING) **/
+.vd {position:relative;}
+.dur { position:absolute; display:inline-block; padding:1px 2px; background:#000; color:#fff; font-size: large; opacity: .70;filter:Alpha(Opacity=60);}
+
+._jsPlumb_drag_select * {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: -moz-none;
+    -ms-user-select: none;
+    user-select: none
+}
+#vcart {
+    font-size: 12px;
+    width: 100vw;
+    margin:0;
+    height: calc(100vh - 87px);
+    text-align: center;
+    text-transform: capitalize;
+    position: relative;
+    border: none;
+    overflow: hidden;
+}
+.print #vcart {
+    border: none;
+}
+.vcart-inner {
+    position: relative;
+    width: 15000px;
+    background-color: #fcf9f9;
+    height: 15000px;
+    margin: 0;
+}
+.vcart-inner.modern {
+    background-color: #5e6770;
+}
+.vcart-inner.trendy {
+    background-color: #F8F6F3;
+}
+.component {
+    border:1px solid #346789;
+    border-radius:0.5em;
+    opacity:0.8;
+    filter:alpha(opacity=80);
+    background-color:white;
+    color:black;
+    padding:0.5em;
+    font-size:0.8em;
+}
+.component:hover {
+    border:1px solid #123456;
+    box-shadow: 2px 2px 19px #444;
+    -o-box-shadow: 2px 2px 19px #444;
+    -webkit-box-shadow: 2px 2px 19px #444;
+    -moz-box-shadow: 2px 2px 19px #fff;
+    opacity:0.9;
+    filter:alpha(opacity=90);
+}
+.window {
+    background-color:white;
+    border:1px solid #346789;
+    box-shadow: 2px 2px 19px #e0e0e0;
+    -o-box-shadow: 2px 2px 19px #e0e0e0;
+    -webkit-box-shadow: 2px 2px 19px #e0e0e0;
+    -moz-box-shadow: 2px 2px 19px #e0e0e0;
+    -moz-border-radius:0.5em;
+    border-radius:0.5em;
+    position:absolute;
+    color:black;
+    padding:5px;
+    width:132px;
+    height:auto;
+    line-height: 14px;
+    -webkit-transition: -webkit-box-shadow 0.15s ease-in;
+    -moz-transition: -moz-box-shadow 0.15s ease-in;
+    -o-transition: -o-box-shadow 0.15s ease-in;
+    transition: box-shadow 0.15s ease-in;
+    z-index:50;
+}
+.window:hover {
+    border:1px solid #123456;
+    box-shadow: 2px 2px 19px #444;
+    -o-box-shadow: 2px 2px 19px #444;
+    -webkit-box-shadow: 2px 2px 19px #444;
+    -moz-box-shadow: 2px 2px 19px #fff;
+    opacity:0.9;
+    filter:alpha(opacity=90);
+}
+.window a {
+    font-family:helvetica;
+}
+
+._jsPlumb_connector { z-index:18; }
+._jsPlumb_endpoint { z-index:19; }
+._jsPlumb_overlay { z-index:20; }
+
+.aLabel {
+    background-color:white;
+    padding:0.4em;
+    font:12px sans-serif;
+    color:#444;
+    z-index:21;
+    border:1px solid gray;
+    opacity:0.8;
+    filter:alpha(opacity=80);
+    cursor: pointer;
+}
+.aLabel._jsPlumb_hover {
+    background-color:#5C96BC;
+    color:white;
+    border:1px solid white;
+}
+
+._jsPlumb_connector { z-index:18; }
+._jsPlumb_endpoint { z-index:19; }
+._jsPlumb_overlay { z-index:20; }
+
+/** ELEMENTS **/
+.chart-demo.window {
+    border:0.1em solid #d4e06b;
+    width:136px; height: auto;
+    line-height:20px;
+}
+.chart-demo.modern, .chart-demo.trendy  {
+    box-shadow: none;
+}
+
+/** HOVER EFFECTS **/
+.chart-demo.window:hover, .chart-demo.window._jsPlumb_source_hover, .chart-demo.window._jsPlumb_target_hover {
+    font-weight:bold;
+}
+
+.chart-demo .window.female {
+    border:0.1em solid #c41b8e;
+    background-color:#fac9ea;
+    font-size:93%;
+}
+.chart-demo .window.female.modern {
+    background-color:#fff;
+}
+.chart-demo .window.female.trendy {
+    background-color:#fff;
+}
+.chart-demo .window.female.trendy:hover {
+    padding: 4px;
+}
+.chart-demo .window.female:hover {
+    border:0.1em solid #861060;
+    background-color:#861060;
+    color:#fff;
+}
+.chart-demo .window.female.active {
+    border:0.1em solid #861060 !important;
+    background-color: #861060 !important;
+    color: #fff !important;
+}
+.chart-demo .window.male {
+    border:0.1em solid #284db9;
+    background-color:#a8bcf7;
+    font-size: 90%;
+}
+.chart-demo .window.male:hover, .chart-demo .window.male.modern:hover {
+    border:0.1em solid #16348d;
+    background-color:#16348d;
+    color:#fff;
+}
+.chart-demo .window.male.modern {
+    background-color:#fff;
+}
+.chart-demo .window.male.trendy {
+    background-color:#fff;
+}
+.chart-demo .window.male.trendy:hover {
+    border:0.1em solid #16348d;
+    background-color:#16348d;
+    padding: 4px;
+}
+.chart-demo .window.male.active, .chart-demo .window.male.modern.active {
+    border: 0.1em solid #16348d !important;
+    background-color: #16348d !important;
+    color: #fff !important;
+}
+
+.chart-demo .window.author {
+    border:0.1em solid #000;
+    background-color:#5a5358;
+    color:#fff;
+    font-size:93%;
+}
+.chart-demo .window.modern.author {
+    border:0.1em solid #000;
+    background-color:#000;
+    color:#fff;
+    font-size:93%;
+}
+.chart-demo .window.trendy.author {
+    border:0.1em solid #000;
+    background-color:#555555;
+    color:#fff;
+    font-size:93%;
+}
+.chart-demo .window.author:hover, .chart-demo .window.modern.author:hover {
+    border:0.1em solid #000;
+    background-color:#41393e;
+    color:#fff;
+}
+.chart-demo .window.trendy.author:hover {
+    background-color:#555555;
+}
+.chart-demo .window.author.active, .chart-demo .window.modern.author.active {
+    border: 0.1em solid #000 !important;
+    background-color: #41393e !important;
+    color: #fff !important;
+}
+.chart-demo .window.trendy.author.active {
+    background-color: #555555 !important;
+}
+
+.chart-demo .window.pending {
+    border: 2px dotted #284db9 !important;
+    background-color: #fff !important;
+    color:#000 !important;
+}
+.chart-demo .window.pending:hover {
+    background-color: #fff !important;
+    color:#000 !important;
+}
+.node-action{
+    position: absolute;
+    top: -10px;
+    border-radius: 50%;
+    padding: 3px;
+    font-size: 20px;
+}
+.info {
+    right: -8px;
+    background-color: #ccc;
+}
+.info:hover{
+    background-color: #17a2b8;
+}
+.approve {
+    right: 17px;
+    background-color: #ccc;
+}
+.approve:hover{
+    background-color: #28a745;
+}
+.reject {
+    right: -8px;
+    background-color: #ccc;
+}
+.reject:hover{
+    background-color: #dc3545;
+}
+.node-collapse {
+    bottom: -16px;
+    top: auto;
+    left: 30px;
+    background-color: #ccc;
+}
+.node-collapse:hover{
+    background-color: #17a2b8;
+}
+.edit-info {
+    background-color: #2a94d6;
+    border:0.1em solid  #2a94d6;
+    background-image: none;
+}
+.edit-info:hover {
+    background-color: #1a6696;
+    border:0.1em solid  #2a94d6;
+    background-image: none;
+}
+
+/************************  TOOLTIP   *******************************/
+.tooltip-app, .tooltip-node {
+    opacity: 1;
+    line-height: 0;
+}
+
+.tooltip-app .tooltiptext, .tooltip-node .nodetext {
+    font-family: "Open Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+    visibility: hidden;
+    width: 120px;
+    background-color: #555;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -60px;
+    opacity: 0;
+    line-height: 1.4;
+    transition: opacity 0.3s;
+}
+
+.tooltip-node .nodetext {
+    bottom: 105%;
+}
+
+.tooltip-app .tooltiptext::after, .tooltip-node .nodetext::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #555 transparent transparent transparent;
+}
+
+.tooltip-app:hover .tooltiptext, .tooltip-node:hover .nodetext {
+    visibility: visible;
+    opacity: 1;
+}

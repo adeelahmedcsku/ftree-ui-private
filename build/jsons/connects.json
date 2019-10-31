@@ -1,0 +1,11 @@
+[
+  {"familyid":1,"source":"1m-6f","dest":"1m","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Ebrahim Mohammady ","dname":"Mohammed Vawda","isdeleted":"","checktype":0},
+  {"familyid":1,"source":"1m-6f1","dest":"1m","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Vawda - Family ","dname":"Mohammed Vawda","isdeleted":"","checktype":0},
+  {"familyid":1,"source":"1m-6f-6m","dest":"1m-6f","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Dawjee Mohammady ","dname":"Ebrahim Mohammady ","isdeleted":"","checktype":0},
+  {"familyid":1,"source":"1m-6f-6m1","dest":"1m-6f","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Darvesh Mohammady ","dname":"Ebrahim Mohammady ","isdeleted":"","checktype":0},
+  {"familyid":1,"source":"1m-6f-6m2","dest":"1m-6f","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Taravia Mohammady ","dname":"Ebrahim Mohammady ","isdeleted":"","checktype":0},
+  {"familyid":1,"source":"1m-6f-6m3","dest":"1m-6f","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Kasamjee Mohammady ","dname":"Ebrahim Mohammady ","isdeleted":"","checktype":0},
+  {"familyid":1,"source":"1m-6f-6m3-6f","dest":"1m-6f-6m3","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Yusufjee Mohammady ","dname":"Kasamjee Mohammady ","isdeleted":"","checktype":0},
+  {"familyid":1,"source":"1m-6f-6m3-6f1","dest":"1m-6f-6m3","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Mohammad Mohammady ","dname":"Kasamjee Mohammady ","isdeleted":"","checktype":0},
+  {"familyid":1,"source":"1m-6f-6m3-6f-6m","dest":"1m-6f-6m3-6f","sourcepos":"TopCenter","destpos":"BottomCenter","relation":"Child","sname":"Ebrahim ","dname":"Yusufjee Mohammady ","isdeleted":"","checktype":0}
+]

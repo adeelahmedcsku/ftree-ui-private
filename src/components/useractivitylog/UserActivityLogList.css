@@ -1,0 +1,67 @@
+.datefilter{
+    width: 100%;
+    padding: 40px 0 0 30px;
+    color: white;
+}
+
+.customFilter{
+    display: inline-flex;
+}
+.customFilter label {
+    width: 70px;
+    margin-top: 10px;
+    text-align: left;
+    padding-right: 5px;
+}
+#dvUserActivityLogList {
+    height: 100%;
+    background-color: #2a94d6;
+}
+#dvUserActivityLogList .dropdown-menu {
+    bottom: 100%;
+    top: auto;
+}
+#dvUserActivityLogList .has-feedback .form-control {
+    padding-right: 2px;
+    width: 150px;
+}
+
+.second-label{
+    padding-left: 20px !important;
+    padding-right: 0 !important;
+}
+
+.inline {
+    display: inline-block;
+    border: 1px solid red;
+    margin:10px;
+}
+
+.second-div{
+    float: right;
+    padding-right: 35px;
+}
+.search-box{
+    width: 250px !important;
+}
+
+.react-date-picker__calendar .react-calendar {
+    border-width: thin;
+    color: black !important;
+}
+
+.react-date-picker__button {
+    display: -ms-flexbox;
+    display: flex;
+    border: thin solid gray;
+    background-color: white;
+    color: black;
+}
+
+#log-list-loader {
+    color: #fff;
+}
+
+#activity-list-loader {
+    color: #ffffff;
+}
